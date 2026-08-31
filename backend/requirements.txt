@@ -1,0 +1,28 @@
+# --- Frameworks e Servidor Web ---
+fastapi
+uvicorn
+flask
+
+# --- Comunicação HTTP ---
+requests
+
+# --- Variáveis de Ambiente ---
+python-dotenv  # Este é o pacote oficial do PyPI para usar "from dotenv import load_dotenv"
+
+# --- Criptografia e Segurança ---
+cryptography
+
+
+# --- Agendamento de Tarefas (Robô Nuvem) ---
+schedule
+
+# =====================================================================
+# NOTA SOBRE BIBLIOTECAS NATIVAS
+# =====================================================================
+# As bibliotecas abaixo já vêm instaladas por padrão no Python 3.
+# Não é possível (nem necessário) instalá-las via pip:
+# 
+# os, sys, time, datetime, json, logging, threading, re, 
+# secrets, urllib, http, hmac, hashlib, sqlite3, smtplib, 
+# email, base64, uuid
+# =====================================================================
